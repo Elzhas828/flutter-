@@ -1,0 +1,229 @@
+{
+  "@@locale": "ru",
+  "@@last_modified": "2024-10-08T14:11:45.000Z",
+  
+  "appTitle": "GPA Калькулятор",
+  "@appTitle": {
+    "description": "Название приложения"
+  },
+  
+  "loading": "Загрузка...",
+  "@loading": {
+    "description": "Текст загрузки"
+  },
+  
+  "error": "Ошибка",
+  "@error": {
+    "description": "Общий текст ошибки"
+  },
+  
+  "success": "Успешно",
+  "@success": {
+    "description": "Текст успешного выполнения"
+  },
+  
+  "cancel": "Отмена",
+  "@cancel": {
+    "description": "Кнопка отмены"
+  },
+  
+  "save": "Сохранить",
+  "@save": {
+    "description": "Кнопка сохранения"
+  },
+  
+  "delete": "Удалить",
+  "@delete": {
+    "description": "Кнопка удаления"
+  },
+  
+  "edit": "Изменить",
+  "@edit": {
+    "description": "Кнопка редактирования"
+  },
+  
+  "add": "Добавить",
+  "@add": {
+    "description": "Кнопка добавления"
+  },
+  
+  "home": "Главная",
+  "@home": {
+    "description": "Главная страница"
+  },
+  
+  "settings": "Настройки",
+  "@settings": {
+    "description": "Страница настроек"
+  },
+  
+  "results": "Результаты",
+  "@results": {
+    "description": "Страница результатов"
+  },
+  
+  "importExport": "Импорт/Экспорт",
+  "@importExport": {
+    "description": "Страница импорта и экспорта"
+  },
+  
+  "courses": "Курсы",
+  "@courses": {
+    "description": "Курсы"
+  },
+  
+  "addCourse": "Добавить курс",
+  "@addCourse": {
+    "description": "Добавление нового курса"
+  },
+  
+  "editCourse": "Редактировать курс",
+  "@editCourse": {
+    "description": "Редактирование курса"
+  },
+  
+  "deleteCourse": "Удалить курс",
+  "@deleteCourse": {
+    "description": "Удаление курса"
+  },
+  
+  "courseName": "Название курса",
+  "@courseName": {
+    "description": "Поле названия курса"
+  },
+  
+  "credits": "Кредиты",
+  "@credits": {
+    "description": "Количество кредитов"
+  },
+  
+  "grade": "Оценка",
+  "@grade": {
+    "description": "Оценка за курс"
+  },
+  
+  "semester": "Семестр",
+  "@semester": {
+    "description": "Семестр"
+  },
+  
+  "gpa": "GPA",
+  "@gpa": {
+    "description": "Средний балл"
+  },
+  
+  "currentGPA": "Текущий GPA",
+  "@currentGPA": {
+    "description": "Текущий средний балл"
+  },
+  
+  "overallGPA": "Общий GPA",
+  "@overallGPA": {
+    "description": "Общий средний балл"
+  },
+  
+  "language": "Язык",
+  "@language": {
+    "description": "Настройка языка"
+  },
+  
+  "theme": "Тема",
+  "@theme": {
+    "description": "Настройка темы"
+  },
+  
+  "lightTheme": "Светлая",
+  "@lightTheme": {
+    "description": "Светлая тема"
+  },
+  
+  "darkTheme": "Тёмная",
+  "@darkTheme": {
+    "description": "Тёмная тема"
+  },
+  
+  "systemTheme": "Системная",
+  "@systemTheme": {
+    "description": "Системная тема"
+  },
+  
+  "import": "Импорт",
+  "@import": {
+    "description": "Импорт данных"
+  },
+  
+  "export": "Экспорт",
+  "@export": {
+    "description": "Экспорт данных"
+  },
+  
+  "backup": "Резервная копия",
+  "@backup": {
+    "description": "Создание резервной копии"
+  },
+  
+  "statistics": "Статистика",
+  "@statistics": {
+    "description": "Статистика"
+  },
+  
+  "totalCourses": "Всего курсов",
+  "@totalCourses": {
+    "description": "Общее количество курсов"
+  },
+  
+  "totalCredits": "Всего кредитов",
+  "@totalCredits": {
+    "description": "Общее количество кредитов"
+  },
+  
+  "noCourses": "Курсы ещё не добавлены",
+  "@noCourses": {
+    "description": "Сообщение когда нет курсов"
+  },
+  
+  "courseAdded": "Курс успешно добавлен",
+  "@courseAdded": {
+    "description": "Сообщение об успешном добавлении курса"
+  },
+  
+  "courseUpdated": "Курс успешно обновлён",
+  "@courseUpdated": {
+    "description": "Сообщение об успешном обновлении курса"
+  },
+  
+  "courseDeleted": "Курс успешно удалён",
+  "@courseDeleted": {
+    "description": "Сообщение об успешном удалении курса"
+  },
+  
+  "confirmDelete": "Удалить этот курс?",
+  "@confirmDelete": {
+    "description": "Подтверждение удаления курса"
+  },
+  
+  "actionCannotBeUndone": "Это действие нельзя отменить",
+  "@actionCannotBeUndone": {
+    "description": "Предупреждение о необратимости действия"
+  },
+  
+  "excellent": "Отлично",
+  "@excellent": {
+    "description": "Отличная оценка"
+  },
+  
+  "good": "Хорошо",
+  "@good": {
+    "description": "Хорошая оценка"
+  },
+  
+  "satisfactory": "Удовлетворительно",
+  "@satisfactory": {
+    "description": "Удовлетворительная оценка"
+  },
+  
+  "unsatisfactory": "Неудовлетворительно",
+  "@unsatisfactory": {
+    "description": "Неудовлетворительная оценка"
+  }
+}

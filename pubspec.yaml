@@ -1,0 +1,67 @@
+name: gpa_calculator
+description: "Мобильное приложение для расчёта GPA / GPA есептейтин мобильді қосымша"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # Управление состоянием / Күйді басқару
+  provider: ^6.1.1
+  
+  # Хранение данных / Деректерді сақтау
+  path_provider: ^2.1.1
+  
+  # Локализация / Локализация
+  intl: ^0.20.2
+  
+  # Настройки / Параметрлер
+  shared_preferences: ^2.2.2
+  
+  # Импорт/Экспорт / Импорт/Экспорт
+  file_picker: ^8.0.0
+  path: ^1.8.3
+  
+  # UI / Пользовательский интерфейс
+  cupertino_icons: ^1.0.6
+  fl_chart: ^1.1.1
+  google_fonts: ^8.0.0
+  flutter_staggered_animations: ^1.1.1
+  
+  # Backend / Бэкенд
+  postgres: ^3.1.0
+  crypto: ^3.0.3 # For password hashing
+  
+  # PDF / PDF
+  pdf: ^3.10.4
+  printing: ^5.11.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Генерация локализации / Локализацияны генерациялау
+  generate: true
+  
+  assets:
+    - assets/icons/
+    - assets/lang/
+
+flutter_intl:
+  enabled: true
+  class_name: S
+  main_locale: ru
+  arb_dir: assets/lang
+  output_dir: lib/src/l10n

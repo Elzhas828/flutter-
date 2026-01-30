@@ -1,0 +1,229 @@
+{
+  "@@locale": "kk",
+  "@@last_modified": "2024-10-08T14:11:45.000Z",
+  
+  "appTitle": "GPA Калькуляторы",
+  "@appTitle": {
+    "description": "Қосымша атауы"
+  },
+  
+  "loading": "Жүктелуде...",
+  "@loading": {
+    "description": "Жүктеу мәтіні"
+  },
+  
+  "error": "Қате",
+  "@error": {
+    "description": "Жалпы қате мәтіні"
+  },
+  
+  "success": "Сәтті",
+  "@success": {
+    "description": "Сәтті орындалу мәтіні"
+  },
+  
+  "cancel": "Болдырмау",
+  "@cancel": {
+    "description": "Болдырмау батырмасы"
+  },
+  
+  "save": "Сақтау",
+  "@save": {
+    "description": "Сақтау батырмасы"
+  },
+  
+  "delete": "Жою",
+  "@delete": {
+    "description": "Жою батырмасы"
+  },
+  
+  "edit": "Өңдеу",
+  "@edit": {
+    "description": "Өңдеу батырмасы"
+  },
+  
+  "add": "Қосу",
+  "@add": {
+    "description": "Қосу батырмасы"
+  },
+  
+  "home": "Басты бет",
+  "@home": {
+    "description": "Басты бет"
+  },
+  
+  "settings": "Параметрлер",
+  "@settings": {
+    "description": "Параметрлер беті"
+  },
+  
+  "results": "Нәтижелер",
+  "@results": {
+    "description": "Нәтижелер беті"
+  },
+  
+  "importExport": "Импорт/Экспорт",
+  "@importExport": {
+    "description": "Импорт және экспорт беті"
+  },
+  
+  "courses": "Курстар",
+  "@courses": {
+    "description": "Курстар"
+  },
+  
+  "addCourse": "Курс қосу",
+  "@addCourse": {
+    "description": "Жаңа курс қосу"
+  },
+  
+  "editCourse": "Курсты өңдеу",
+  "@editCourse": {
+    "description": "Курсты өңдеу"
+  },
+  
+  "deleteCourse": "Курсты жою",
+  "@deleteCourse": {
+    "description": "Курсты жою"
+  },
+  
+  "courseName": "Курс атауы",
+  "@courseName": {
+    "description": "Курс атауы өрісі"
+  },
+  
+  "credits": "Кредиттер",
+  "@credits": {
+    "description": "Кредиттер саны"
+  },
+  
+  "grade": "Баға",
+  "@grade": {
+    "description": "Курс бағасы"
+  },
+  
+  "semester": "Семестр",
+  "@semester": {
+    "description": "Семестр"
+  },
+  
+  "gpa": "GPA",
+  "@gpa": {
+    "description": "Орташа балл"
+  },
+  
+  "currentGPA": "Ағымдағы GPA",
+  "@currentGPA": {
+    "description": "Ағымдағы орташа балл"
+  },
+  
+  "overallGPA": "Жалпы GPA",
+  "@overallGPA": {
+    "description": "Жалпы орташа балл"
+  },
+  
+  "language": "Тіл",
+  "@language": {
+    "description": "Тіл параметрі"
+  },
+  
+  "theme": "Тақырып",
+  "@theme": {
+    "description": "Тақырып параметрі"
+  },
+  
+  "lightTheme": "Ашық",
+  "@lightTheme": {
+    "description": "Ашық тақырып"
+  },
+  
+  "darkTheme": "Қараңғы",
+  "@darkTheme": {
+    "description": "Қараңғы тақырып"
+  },
+  
+  "systemTheme": "Жүйелік",
+  "@systemTheme": {
+    "description": "Жүйелік тақырып"
+  },
+  
+  "import": "Импорт",
+  "@import": {
+    "description": "Деректерді импорттау"
+  },
+  
+  "export": "Экспорт",
+  "@export": {
+    "description": "Деректерді экспорттау"
+  },
+  
+  "backup": "Резервтік көшірме",
+  "@backup": {
+    "description": "Резервтік көшірме жасау"
+  },
+  
+  "statistics": "Статистика",
+  "@statistics": {
+    "description": "Статистика"
+  },
+  
+  "totalCourses": "Жалпы курстар",
+  "@totalCourses": {
+    "description": "Жалпы курстар саны"
+  },
+  
+  "totalCredits": "Жалпы кредиттер",
+  "@totalCredits": {
+    "description": "Жалпы кредиттер саны"
+  },
+  
+  "noCourses": "Әлі курстар қосылмаған",
+  "@noCourses": {
+    "description": "Курстар жоқ кездегі хабарлама"
+  },
+  
+  "courseAdded": "Курс сәтті қосылды",
+  "@courseAdded": {
+    "description": "Курс сәтті қосылғаны туралы хабарлама"
+  },
+  
+  "courseUpdated": "Курс сәтті жаңартылды",
+  "@courseUpdated": {
+    "description": "Курс сәтті жаңартылғаны туралы хабарлама"
+  },
+  
+  "courseDeleted": "Курс сәтті жойылды",
+  "@courseDeleted": {
+    "description": "Курс сәтті жойылғаны туралы хабарлама"
+  },
+  
+  "confirmDelete": "Бұл курсты жою керек пе?",
+  "@confirmDelete": {
+    "description": "Курсты жоюды растау"
+  },
+  
+  "actionCannotBeUndone": "Бұл әрекетті қайтару мүмкін емес",
+  "@actionCannotBeUndone": {
+    "description": "Әрекеттің қайтарылмайтындығы туралы ескерту"
+  },
+  
+  "excellent": "Өте жақсы",
+  "@excellent": {
+    "description": "Өте жақсы баға"
+  },
+  
+  "good": "Жақсы",
+  "@good": {
+    "description": "Жақсы баға"
+  },
+  
+  "satisfactory": "Қанағаттанарлық",
+  "@satisfactory": {
+    "description": "Қанағаттанарлық баға"
+  },
+  
+  "unsatisfactory": "Қанағаттанарлықсыз",
+  "@unsatisfactory": {
+    "description": "Қанағаттанарлықсыз баға"
+  }
+}
